@@ -1,0 +1,9 @@
+{
+  "name": "telemetry-vercel",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "mongoose": "^8.5.0"
+  }
+}
